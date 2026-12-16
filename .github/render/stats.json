@@ -42,14 +42,6 @@
   "waveformDays": 120,
   "waveform": [
     {
-      "height": 84,
-      "on": true
-    },
-    {
-      "height": 55,
-      "on": true
-    },
-    {
       "height": 5,
       "on": false
     },
@@ -520,7 +512,15 @@
     {
       "height": 5,
       "on": false
+    },
+    {
+      "height": 5,
+      "on": false
+    },
+    {
+      "height": 5,
+      "on": false
     }
   ],
-  "generated": "2026-12-14"
+  "generated": "2026-12-16"
 }
