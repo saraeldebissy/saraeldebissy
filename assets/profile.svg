@@ -231,17 +231,17 @@
                begin="2.33s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.33s" fill="freeze"/></rect>
-<rect x="94.17" y="1111.90" width="8.04"
-          height="3.10" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
-               begin="2.34s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
-               begin="2.34s" fill="freeze"/></rect>
-<rect x="103.21" y="1095.16" width="8.04"
+<rect x="94.17" y="1095.16" width="8.04"
           height="19.84" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="19.84" dur="0.5s"
-               begin="2.35s" fill="freeze"/>
+               begin="2.34s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1095.16" dur="0.5s"
+               begin="2.34s" fill="freeze"/></rect>
+<rect x="103.21" y="1111.90" width="8.04"
+          height="3.10" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
+               begin="2.35s" fill="freeze"/>
+      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.35s" fill="freeze"/></rect>
 <rect x="112.25" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
@@ -273,11 +273,11 @@
                begin="2.40s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.40s" fill="freeze"/></rect>
-<rect x="157.46" y="1111.90" width="8.04"
-          height="3.10" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
+<rect x="157.46" y="1095.16" width="8.04"
+          height="19.84" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="19.84" dur="0.5s"
                begin="2.41s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
+      <animate attributeName="y" from="1115" to="1095.16" dur="0.5s"
                begin="2.41s" fill="freeze"/></rect>
 <rect x="166.50" y="1095.16" width="8.04"
           height="19.84" fill="#ff8a4c">
@@ -285,11 +285,11 @@
                begin="2.42s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1095.16" dur="0.5s"
                begin="2.42s" fill="freeze"/></rect>
-<rect x="175.54" y="1095.16" width="8.04"
-          height="19.84" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="19.84" dur="0.5s"
+<rect x="175.54" y="1111.90" width="8.04"
+          height="3.10" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
                begin="2.43s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1095.16" dur="0.5s"
+      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.43s" fill="freeze"/></rect>
 <rect x="184.58" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
@@ -441,17 +441,17 @@
                begin="2.68s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.68s" fill="freeze"/></rect>
-<rect x="410.63" y="1111.90" width="8.04"
-          height="3.10" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
-               begin="2.69s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
-               begin="2.69s" fill="freeze"/></rect>
-<rect x="419.67" y="1101.36" width="8.04"
+<rect x="410.63" y="1101.36" width="8.04"
           height="13.64" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="13.64" dur="0.5s"
-               begin="2.70s" fill="freeze"/>
+               begin="2.69s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1101.36" dur="0.5s"
+               begin="2.69s" fill="freeze"/></rect>
+<rect x="419.67" y="1111.90" width="8.04"
+          height="3.10" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
+               begin="2.70s" fill="freeze"/>
+      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.70s" fill="freeze"/></rect>
 <rect x="428.71" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
@@ -459,29 +459,29 @@
                begin="2.71s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.71s" fill="freeze"/></rect>
-<rect x="437.75" y="1111.90" width="8.04"
-          height="3.10" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
-               begin="2.72s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
-               begin="2.72s" fill="freeze"/></rect>
-<rect x="446.79" y="1101.36" width="8.04"
+<rect x="437.75" y="1101.36" width="8.04"
           height="13.64" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="13.64" dur="0.5s"
-               begin="2.73s" fill="freeze"/>
+               begin="2.72s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1101.36" dur="0.5s"
-               begin="2.73s" fill="freeze"/></rect>
-<rect x="455.83" y="1073.46" width="8.04"
+               begin="2.72s" fill="freeze"/></rect>
+<rect x="446.79" y="1073.46" width="8.04"
           height="41.54" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="41.54" dur="0.5s"
-               begin="2.74s" fill="freeze"/>
+               begin="2.73s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1073.46" dur="0.5s"
-               begin="2.74s" fill="freeze"/></rect>
-<rect x="464.88" y="1067.26" width="8.04"
+               begin="2.73s" fill="freeze"/></rect>
+<rect x="455.83" y="1067.26" width="8.04"
           height="47.74" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="47.74" dur="0.5s"
-               begin="2.75s" fill="freeze"/>
+               begin="2.74s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1067.26" dur="0.5s"
+               begin="2.74s" fill="freeze"/></rect>
+<rect x="464.88" y="1111.90" width="8.04"
+          height="3.10" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
+               begin="2.75s" fill="freeze"/>
+      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.75s" fill="freeze"/></rect>
 <rect x="473.92" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
@@ -513,59 +513,59 @@
                begin="2.80s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.80s" fill="freeze"/></rect>
-<rect x="519.13" y="1111.90" width="8.04"
-          height="3.10" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
-               begin="2.81s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
-               begin="2.81s" fill="freeze"/></rect>
-<rect x="528.17" y="1095.16" width="8.04"
+<rect x="519.13" y="1095.16" width="8.04"
           height="19.84" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="19.84" dur="0.5s"
-               begin="2.82s" fill="freeze"/>
+               begin="2.81s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1095.16" dur="0.5s"
-               begin="2.82s" fill="freeze"/></rect>
-<rect x="537.21" y="1090.82" width="8.04"
+               begin="2.81s" fill="freeze"/></rect>
+<rect x="528.17" y="1090.82" width="8.04"
           height="24.18" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="24.18" dur="0.5s"
-               begin="2.83s" fill="freeze"/>
+               begin="2.82s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1090.82" dur="0.5s"
-               begin="2.83s" fill="freeze"/></rect>
-<rect x="546.25" y="1095.16" width="8.04"
+               begin="2.82s" fill="freeze"/></rect>
+<rect x="537.21" y="1095.16" width="8.04"
           height="19.84" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="19.84" dur="0.5s"
-               begin="2.84s" fill="freeze"/>
+               begin="2.83s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1095.16" dur="0.5s"
-               begin="2.84s" fill="freeze"/></rect>
-<rect x="555.29" y="1053.00" width="8.04"
+               begin="2.83s" fill="freeze"/></rect>
+<rect x="546.25" y="1053.00" width="8.04"
           height="62.00" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="62.00" dur="0.5s"
-               begin="2.85s" fill="freeze"/>
+               begin="2.84s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1053.00" dur="0.5s"
-               begin="2.85s" fill="freeze"/></rect>
-<rect x="564.33" y="1069.12" width="8.04"
+               begin="2.84s" fill="freeze"/></rect>
+<rect x="555.29" y="1069.12" width="8.04"
           height="45.88" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="45.88" dur="0.5s"
-               begin="2.86s" fill="freeze"/>
+               begin="2.85s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1069.12" dur="0.5s"
-               begin="2.86s" fill="freeze"/></rect>
-<rect x="573.38" y="1087.10" width="8.04"
+               begin="2.85s" fill="freeze"/></rect>
+<rect x="564.33" y="1087.10" width="8.04"
           height="27.90" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="27.90" dur="0.5s"
-               begin="2.87s" fill="freeze"/>
+               begin="2.86s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1087.10" dur="0.5s"
-               begin="2.87s" fill="freeze"/></rect>
-<rect x="582.42" y="1111.90" width="8.04"
+               begin="2.86s" fill="freeze"/></rect>
+<rect x="573.38" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="3.10" dur="0.5s"
-               begin="2.88s" fill="freeze"/>
+               begin="2.87s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
-               begin="2.88s" fill="freeze"/></rect>
-<rect x="591.46" y="1080.90" width="8.04"
+               begin="2.87s" fill="freeze"/></rect>
+<rect x="582.42" y="1080.90" width="8.04"
           height="34.10" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="34.10" dur="0.5s"
-               begin="2.89s" fill="freeze"/>
+               begin="2.88s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1080.90" dur="0.5s"
+               begin="2.88s" fill="freeze"/></rect>
+<rect x="591.46" y="1111.90" width="8.04"
+          height="3.10" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
+               begin="2.89s" fill="freeze"/>
+      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.89s" fill="freeze"/></rect>
 <rect x="600.50" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
@@ -591,35 +591,35 @@
                begin="2.93s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.93s" fill="freeze"/></rect>
-<rect x="636.67" y="1111.90" width="8.04"
-          height="3.10" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
-               begin="2.94s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
-               begin="2.94s" fill="freeze"/></rect>
-<rect x="645.71" y="1101.36" width="8.04"
+<rect x="636.67" y="1101.36" width="8.04"
           height="13.64" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="13.64" dur="0.5s"
-               begin="2.95s" fill="freeze"/>
+               begin="2.94s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1101.36" dur="0.5s"
-               begin="2.95s" fill="freeze"/></rect>
-<rect x="654.75" y="1084.00" width="8.04"
+               begin="2.94s" fill="freeze"/></rect>
+<rect x="645.71" y="1084.00" width="8.04"
           height="31.00" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="31.00" dur="0.5s"
-               begin="2.96s" fill="freeze"/>
+               begin="2.95s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1084.00" dur="0.5s"
-               begin="2.96s" fill="freeze"/></rect>
-<rect x="663.79" y="1095.16" width="8.04"
+               begin="2.95s" fill="freeze"/></rect>
+<rect x="654.75" y="1095.16" width="8.04"
           height="19.84" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="19.84" dur="0.5s"
-               begin="2.97s" fill="freeze"/>
+               begin="2.96s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1095.16" dur="0.5s"
-               begin="2.97s" fill="freeze"/></rect>
-<rect x="672.83" y="1101.36" width="8.04"
+               begin="2.96s" fill="freeze"/></rect>
+<rect x="663.79" y="1101.36" width="8.04"
           height="13.64" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="13.64" dur="0.5s"
-               begin="2.98s" fill="freeze"/>
+               begin="2.97s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1101.36" dur="0.5s"
+               begin="2.97s" fill="freeze"/></rect>
+<rect x="672.83" y="1111.90" width="8.04"
+          height="3.10" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
+               begin="2.98s" fill="freeze"/>
+      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="2.98s" fill="freeze"/></rect>
 <rect x="681.88" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
@@ -633,17 +633,17 @@
                begin="3.00s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="3.00s" fill="freeze"/></rect>
-<rect x="699.96" y="1111.90" width="8.04"
-          height="3.10" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
-               begin="3.01s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
-               begin="3.01s" fill="freeze"/></rect>
-<rect x="709.00" y="1101.36" width="8.04"
+<rect x="699.96" y="1101.36" width="8.04"
           height="13.64" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="13.64" dur="0.5s"
-               begin="3.02s" fill="freeze"/>
+               begin="3.01s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1101.36" dur="0.5s"
+               begin="3.01s" fill="freeze"/></rect>
+<rect x="709.00" y="1111.90" width="8.04"
+          height="3.10" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
+               begin="3.02s" fill="freeze"/>
+      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="3.02s" fill="freeze"/></rect>
 <rect x="718.04" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
@@ -669,17 +669,17 @@
                begin="3.06s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="3.06s" fill="freeze"/></rect>
-<rect x="754.21" y="1111.90" width="8.04"
-          height="3.10" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
-               begin="3.07s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
-               begin="3.07s" fill="freeze"/></rect>
-<rect x="763.25" y="1084.00" width="8.04"
+<rect x="754.21" y="1084.00" width="8.04"
           height="31.00" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="31.00" dur="0.5s"
-               begin="3.08s" fill="freeze"/>
+               begin="3.07s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1084.00" dur="0.5s"
+               begin="3.07s" fill="freeze"/></rect>
+<rect x="763.25" y="1111.90" width="8.04"
+          height="3.10" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
+               begin="3.08s" fill="freeze"/>
+      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="3.08s" fill="freeze"/></rect>
 <rect x="772.29" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
@@ -711,17 +711,17 @@
                begin="3.13s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="3.13s" fill="freeze"/></rect>
-<rect x="817.50" y="1111.90" width="8.04"
-          height="3.10" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
-               begin="3.14s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
-               begin="3.14s" fill="freeze"/></rect>
-<rect x="826.54" y="1090.82" width="8.04"
+<rect x="817.50" y="1090.82" width="8.04"
           height="24.18" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="24.18" dur="0.5s"
-               begin="3.15s" fill="freeze"/>
+               begin="3.14s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1090.82" dur="0.5s"
+               begin="3.14s" fill="freeze"/></rect>
+<rect x="826.54" y="1111.90" width="8.04"
+          height="3.10" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
+               begin="3.15s" fill="freeze"/>
+      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="3.15s" fill="freeze"/></rect>
 <rect x="835.58" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
@@ -735,17 +735,17 @@
                begin="3.17s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="3.17s" fill="freeze"/></rect>
-<rect x="853.67" y="1111.90" width="8.04"
-          height="3.10" fill="#ff8a4c">
-      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
-               begin="3.18s" fill="freeze"/>
-      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
-               begin="3.18s" fill="freeze"/></rect>
-<rect x="862.71" y="1101.36" width="8.04"
+<rect x="853.67" y="1101.36" width="8.04"
           height="13.64" fill="#ff8a4c">
       <animate attributeName="height" from="0" to="13.64" dur="0.5s"
-               begin="3.19s" fill="freeze"/>
+               begin="3.18s" fill="freeze"/>
       <animate attributeName="y" from="1115" to="1101.36" dur="0.5s"
+               begin="3.18s" fill="freeze"/></rect>
+<rect x="862.71" y="1111.90" width="8.04"
+          height="3.10" fill="#ff8a4c">
+      <animate attributeName="height" from="0" to="3.10" dur="0.5s"
+               begin="3.19s" fill="freeze"/>
+      <animate attributeName="y" from="1115" to="1111.90" dur="0.5s"
                begin="3.19s" fill="freeze"/></rect>
 <rect x="871.75" y="1111.90" width="8.04"
           height="3.10" fill="#ff8a4c">
@@ -1165,7 +1165,7 @@
 </g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="6.5s" fill="freeze"/>
     <text x="600" y="2048" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace" font-size="12.5" fill="#574f73"
-          text-anchor="middle" letter-spacing="1.6">LAST SYNC 2026-12-27</text>
+          text-anchor="middle" letter-spacing="1.6">LAST SYNC 2026-12-28</text>
   </g>
 <rect x="0" y="2062" width="1200" height="36" fill="#ff8a4c"/>
     <clipPath id="mq"><rect x="0" y="2062" width="1200" height="36"/></clipPath>
